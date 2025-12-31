@@ -1,0 +1,2 @@
+# johnlakmak-gmail.com
+ขอบคุณ
